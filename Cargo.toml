@@ -1,5 +1,6 @@
 
 [dependencies]
+minifb = "0.29.0"
 
 [profile.dev]
 opt-level = 1
@@ -11,7 +12,7 @@ opt-level = 3
 path = "src/lib.rs"
 
 [package]
-name = "TerimalRtdm"
+name = "TerimalRtdmMinifb"
 version = "0.0.4"
 edition = "2021"
 authors = ["Hadrian Lazic"]
