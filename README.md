@@ -1,3 +1,6 @@
+This repo was a fork in which I created the minifb feature used in https://crates.io/crates/TerimalRtdm
+It is archived since the code is already a part of it.
+
 ```rust
 use TerimalRtdmMinifb::*;
 fn main() {
